@@ -1,21 +1,5 @@
 # INTRODUCTION
 ## Robots are playing an important role in automation across all the sectors like construction, military, medical, manufacturing, etc. After making some basic robots like line follower robot, computer controlled robot, etc, we have developed this accelerometer based gesture controlled robot by using arduino uno. In this project we have used hand motion to drive the robot. For this purpose we have used accelerometer which works on acceleration.A gesture controlled robot is controlled by using hand in place of any other method like buttons or joystick. Here one only needs to move hand to control the robot. A transmitting device is used in your hand which contains RF Transmitter and accelero-meter. This will transmit command to robot so that it can do the required task like moving forward, reverse, turning left, turning right and stop. All these tasks will be performed by using hand gesture. For more infmation go to the link https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino
-# LINKS
-https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino
-https://store.arduino.cc/usa/arduino-mega-2560-rev3
-https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
-https://www.chegg.com/homework-help/definitions/dc-motor-2
-http://www.geeetech.com/wiki/index.php/One-Channel_Relay_module
-https://www.elprocus.com/potentiometer-construction-working-and-applications/
-https://www.makeuseof.com/tag/what-is-breadboard/
-https://learn.sparkfun.com/tutorials/hobby-servo-tutorial
-https://42bots.com/tutorials/28byj-48-stepper-motor-with-uln2003-driver-and-arduino-uno/
-
-https://blog.sparkfuneducation.com/what-is-jumper-wire
-https://www.quora.com/What-is-the-difference-between-1A-adapter-and-2A-adapter-in-mobile
-https://www.engineersgarage.com/electronic-components/7805-voltage-regulator-ic
-
-
 
 # COMPONENT
 ### 1. Arduino Mego
@@ -50,8 +34,7 @@ For further information go to the link https://www.makeuseof.com/tag/what-is-bre
 ### A light-emitting diode is a semiconductor light source that emits light when current flows through it.
 ### Toy servo SG90
 ![](https://components101.com/sites/default/files/component_pin/Servo-Motor-Wires.png)
-### Servo motors are an easy way to add motion to your electronics projects. Originally used in remote-controlled cars and airplanes, they now crop up in all sorts of other applications. They’re useful because you can precisely control the positioning of these motors. Instruct them where to point, and they’ll do it for you.Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds
-but smaller. You can use any servo code, hardware or library to control these servos. Good for beginners who want to make stuff move without building a motor controller with feedback & gear box, especially since it will fit in small places. It comes with a 3 horns (arms) and hardware.For more information go to the link https://components101.com/servo-motor-basics-pinout-datasheet
+### Servo motors are an easy way to add motion to your electronics projects. Originally used in remote-controlled cars and airplanes, they now crop up in all sorts of other applications. They’re useful because you can precisely control the positioning of these motors. Instruct them where to point, and they’ll do it for you.Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller.You can use any servo code, hardware or library to control these servos. Good for beginners who want to make stuff move without building a motor controller with feedback & gear box, especially since it will fit in small places. It comes with a 3 horns (arms) and hardware.For more information go to the link https://components101.com/servo-motor-basics-pinout-datasheet
 ### Stepper Motor 28BYJ48
 ![](http://42bots.com/wp-content/uploads/2014/02/stepper01.jpg)
 ### The 28BYJ-48 is a small, cheap, 5 volt geared stepping motors. These stepping motors are apparently widely used to control things like automated blinds, A/C units and are mass produced Due to the gear reduction ratio of *approximately* 64:1 it offers decent torque for its size at speeds of about 15 rotations per minute (RPM). With some software “trickery” to accelerate gradually and a higher voltage power source (I tested them with 12 volts DC) I was able to get about 25+ RPM. These little steppers can be purchased together with a small breakout board for the Arduino compatible ULN2003 stepper motor driver for less than $5. Quite a bargain, compared to the price of a geared DC motor, a DC motor controller and a wheel encoder! The low cost and small size makes the 28BYJ-48 an ideal option for small robotic applications, and an excellent introduction to stepper motor control with Arduino.For more information go to the link https://42bots.com/tutorials/28byj-48-stepper-motor-with-uln2003-driver-and-arduino-uno/
