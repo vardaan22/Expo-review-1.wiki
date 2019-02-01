@@ -21,8 +21,7 @@ https://www.google.com/url?sa=i&source=imgres&cd=&cad=rja&uact=8&ved=2ahUKEwi-uL
 ### The Potentiometer is an electric instrument that used to measure the EMF (electro motive force) of a given cell, the internal resistance of a cell. And also it is used to compare EMFs of different cells. It can also use as a variable resistor in most of the applications. Read more https://www.elprocus.com/potentiometer-construction-working-and-applications/
 ### 6. Breadboard
 ![](https://static.makeuseof.com/wp-content/uploads/2018/06/breadboard_iso_670.jpg)
-### The breadboard is the bread-and-butter of DIY electronics. Breadboards allow beginners to get acquainted with circuits without the need for soldering, and even seasoned tinkerers use breadboards as starting points for large-scale projects.
-Read more https://www.makeuseof.com/tag/what-is-breadboard/
+### The breadboard is the bread-and-butter of DIY electronics. Breadboards allow beginners to get acquainted with circuits without the need for soldering, and even seasoned tinkerers use breadboards as starting points for large-scale projects.Read more https://www.makeuseof.com/tag/what-is-breadboard/
 ### 7. Wire Stripper
 ![](https://images.homedepot-static.com/productImages/24179dc7-ea71-4eca-ad1c-966f093185a0/svn/ideal-wire-strippers-45-777-64_1000.jpg)
 ### A tool for removing the insulation from electric wires.
